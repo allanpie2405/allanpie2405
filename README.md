@@ -5,8 +5,6 @@
 💻 Tenho interesse em **Desenvolvimento Web** e estou constantemente buscando
 aprimorar meus conhecimentos através de projetos e estudos.
 
-<div align="center"> <img height="180em" src="https://github-readme-stats.vercel.app/api?username=allanpie2405&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/> <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allanpie2405&layout=compact&langs_count=8&theme=tokyonight"/> </div>
-
 ## 🚀 Atualmente estudando
 
 - JavaScript

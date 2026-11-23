@@ -12,7 +12,6 @@ aprimorar meus conhecimentos através de projetos e estudos.
 - HTML & CSS
 - Tailwind CSS
 - Node.js
-- Git & GitHub
 
 ## 📚 Sobre mim
 
@@ -28,7 +27,7 @@ desenvolvedor a cada projeto.
 ## 🛠️ Tecnologias
 
 <div>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs" />
 </div>
 
 ## 📂 Projetos

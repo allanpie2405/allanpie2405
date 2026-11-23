@@ -35,8 +35,7 @@ desenvolvedor a cada projeto.
 
 Alguns dos projetos que estou desenvolvendo:
 
-- 📝 **To-Do List** — Aplicação de gerenciamento de tarefas utilizando React e Tailwind CSS.
-- 🏫 **Sistema de Reserva de Salas** — Projeto acadêmico voltado para o gerenciamento de reservas.
+- 📝 **Sistema de Agendamento para Barbearias** — Aplicação de gerenciamento Agendamentos de horários e serviços.
 
 ## 🎯 Objetivos
 

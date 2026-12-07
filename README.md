@@ -41,7 +41,6 @@ Alguns dos projetos que estou desenvolvendo:
 - Aprimorar meus conhecimentos em desenvolvimento web
 - Desenvolver projetos cada vez mais completos
 - Aprender desenvolvimento Back-end com Node.js
-- Aprender e utilizar bancos de dados
 - Conseguir minha primeira oportunidade profissional na área de desenvolvimento
 
 ---

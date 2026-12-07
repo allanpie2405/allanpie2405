@@ -7,9 +7,8 @@ aprimorar meus conhecimentos através de projetos e estudos.
 
 ## 🚀 Atualmente estudando
 
-- JavaScript
 - React
-- HTML & CSS
+- Vue.js
 - Tailwind CSS
 - Node.js
 

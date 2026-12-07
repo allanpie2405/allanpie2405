@@ -33,7 +33,8 @@ desenvolvedor a cada projeto.
 
 Alguns dos projetos que estou desenvolvendo:
 
-- 📝 **Sistema de Agendamento para Barbearias** — Aplicação de gerenciamento Agendamentos de horários e serviços.
+- 📝 **Sistema de agendamento para barbearias** — Aplicação de gerenciamento Agendamentos de horários e serviços.
+-  🪙 **Moedinha** — Aplicação de auxilio e organização financeira
 
 ## 🎯 Objetivos
 

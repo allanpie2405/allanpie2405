@@ -9,7 +9,6 @@ aprimorar meus conhecimentos através de projetos e estudos.
 
 - React
 - Vue.js
-- Tailwind CSS
 - Node.js
 
 ## 📚 Sobre mim
@@ -35,14 +34,5 @@ Alguns dos projetos que estou desenvolvendo:
 
 - 📝 **Sistema de agendamento para barbearias** — Aplicação de gerenciamento Agendamentos de horários e serviços.
 -  🪙 **Moedinha** — Aplicação de auxilio e organização financeira
-
-## 🎯 Objetivos
-
-- Aprimorar meus conhecimentos em desenvolvimento web
-- Desenvolver projetos cada vez mais completos
-- Aprender desenvolvimento Back-end com Node.js
-- Conseguir minha primeira oportunidade profissional na área de desenvolvimento
-
----
-
+  
 ⭐ Obrigado por visitar meu perfil!
